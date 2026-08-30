@@ -52,8 +52,8 @@ export default function Home() {
 
   const getFounderImage = () => {
     return theme === "dark" 
-      ? "./0DEADD4C-B7B8-41E9-846C-82C8EFF712D9.PNG"
-      : "./4734B225-AF48-4E68-8025-6AB0A94EE4A9.PNG";
+      ? "/0DEADD4C-B7B8-41E9-846C-82C8EFF712D9.PNG"
+      : "/4734B225-AF48-4E68-8025-6AB0A94EE4A9.PNG";
   };
 
   return (
@@ -122,7 +122,7 @@ export default function Home() {
             </div>
             <div className="order-1 lg:order-2 flex justify-center items-center">
               <div className="w-full max-w-md aspect-square relative rounded-[2.5rem] overflow-hidden shadow-forest border-4 border-forest-primary/10 p-3 bg-white/50 backdrop-blur-sm">
-                <img alt="A Beautiful Jungle Logo Illustration" className="w-full h-full object-cover rounded-[2rem]" src="./29F2700B-8F16-49B4-B1BE-1C7C93A51BD2.PNG" />
+                <img alt="A Beautiful Jungle Logo Illustration" className="w-full h-full object-cover rounded-[2rem]" src="/29F2700B-8F16-49B4-B1BE-1C7C93A51BD2.PNG" />
               </div>
             </div>
           </div>
@@ -152,10 +152,10 @@ export default function Home() {
               
               <div className="lg:col-span-6 grid grid-cols-2 gap-6 justify-center">
                 <div className="relative mx-auto border-forest-primary/95 bg-forest-primary border-[8px] rounded-[2.5rem] shadow-xl overflow-hidden max-w-[240px]">
-                  <img alt="USDA Zone Lookup Screen Screenshot" className="w-full h-auto object-cover" src="./99D7F14F-E415-4E4C-A1F3-8A01E8DE2B42.PNG" />
+                  <img alt="USDA Zone Lookup Screen Screenshot" className="w-full h-auto object-cover" src="/99D7F14F-E415-4E4C-A1F3-8A01E8DE2B42.PNG" />
                 </div>
                 <div className="relative mx-auto border-forest-primary/95 bg-forest-primary border-[8px] rounded-[2.5rem] shadow-xl overflow-hidden max-w-[240px]">
-                  <img alt="Smart Planting Guide Timeframe Calendar Screenshot" className="w-full h-auto object-cover" src="./28CA3DDD-F7B6-479E-9475-9A5DE089B033.PNG" />
+                  <img alt="Smart Planting Guide Timeframe Calendar Screenshot" className="w-full h-auto object-cover" src="/28CA3DDD-F7B6-479E-9475-9A5DE089B033.PNG" />
                 </div>
               </div>
             </div>
