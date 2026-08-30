@@ -1,0 +1,80 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  content: [
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        'nav-bg': 'var(--nav-bg)',
+        'nav-text': 'var(--nav-text)',
+        'hero-bg': 'var(--hero-bg)',
+        'hero-text': 'var(--hero-text)',
+        'hero-title': 'var(--hero-title)',
+        'hero-btn': 'var(--hero-btn)',
+        'preview-bg': 'var(--preview-bg)',
+        'preview-text': 'var(--preview-text)',
+        'preview-title': 'var(--preview-title)',
+        'about-bg': 'var(--about-bg)',
+        'about-text': 'var(--about-text)',
+        'about-title': 'var(--about-title)',
+        'products-bg': 'var(--products-bg)',
+        'products-text': 'var(--products-text)',
+        'products-title': 'var(--products-title)',
+        'product-card-bg': 'var(--product-card-bg)',
+        'product-card-border': 'var(--product-card-border)',
+        'product-card-secondary': 'var(--product-card-secondary-bg)',
+        'product-card-secondary-border': 'var(--product-card-secondary-border)',
+        'videos-bg': 'var(--videos-bg)',
+        'videos-text': 'var(--videos-text)',
+        'videos-title': 'var(--videos-title)',
+        'footer-bg': 'var(--footer-bg)',
+        'footer-text': 'var(--footer-text)',
+        'footer-title': 'var(--footer-title)',
+        'footer-input': 'var(--footer-input-bg)',
+        'footer-input-border': 'var(--footer-input-border)',
+        'footer-input-text': 'var(--footer-input-text)',
+        'footer-social-bg': 'var(--footer-social-bg)',
+        'footer-social-border': 'var(--footer-social-border)',
+        'footer-social-text': 'var(--footer-social-text)',
+        'footer-social-hover-bg': 'var(--footer-social-hover-bg)',
+        'cream-bg': 'var(--bg-main)',
+        'cream-surface': 'var(--bg-surface)',
+        'cream-lowest': 'var(--bg-lowest)',
+        'forest-primary': 'var(--text-primary)',
+        'forest-container': 'var(--brand-primary)',
+        'soil-grey': 'var(--text-main)',
+        'outline-variant-light': 'var(--outline-variant)',
+        'brand-magenta': '#7B1B54',
+        'obsidian-bg': '#131313',
+        'obsidian-surface': '#1c1b1b',
+        'obsidian-lowest': '#0e0e0e',
+        'moss-primary': '#a7d1ac',
+        'moss-container': '#294f33',
+        'outline-light': '#727971',
+        'outline-dark': '#988e90',
+        'outline-variant-dark': '#4c4546',
+        'silver-leaf': '#E4E2E2',
+        'muted-moss': '#424942',
+      },
+      fontFamily: {
+        display: ['"Libre Caslon Text"', 'serif'],
+        body: ['Manrope', 'sans-serif'],
+      },
+      boxShadow: {
+        'forest': '0 10px 30px -10px rgba(20, 58, 32, 0.25)',
+        'forest-dark': '0 10px 30px -10px rgba(0, 0, 0, 0.7)',
+        'magenta-glow': '0 4px 14px 0 rgba(123, 27, 84, 0.4)',
+      }
+    }
+  },
+  plugins: [
+    require('@tailwindcss/forms'),
+    require('@tailwindcss/container-queries')
+  ],
+};
+export default config;
